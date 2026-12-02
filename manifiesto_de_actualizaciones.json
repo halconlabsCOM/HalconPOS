@@ -1,7 +1,7 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver release/COMO_PUBLICAR_UNA_VERSION.md.",
   "latest_version": "1.0.58",
-  "min_version": "1.0.57",
+  "min_version": "1.0.58",
   "is_mandatory": true,
   "release_date": "2026-12-01",
   "release_notes": {
@@ -42,5 +42,5 @@
       "sha256": "257be808731b80ee8f8f7bf2a9c457f6fbc0869eb5ab349ef754191bd467d22b"
     }
   },
-  "_por_que_min_version_sube_ahora": "26/11/2026: lo decidió el dueño («Sí, subir a 1.0.57») después de publicar los binarios y verificar las descargas. La 1.0.57 lleva el motor único de números (importes, cantidades y porcentajes exactos en la app y en el servidor, que ya corre la 1.0.57 con la base migrada) y el pago de compras impagas: todos actualizan para que app y servidor calculen igual."
+  "_por_que_min_version_sube_ahora": "01/12/2026: decisión del dueño, tomada antes de la ventana y confirmada con «desplegar todo». La 1.0.58 renombra las columnas de precio (Público, Contado, Tarjeta, Online, Mayorista, Distribuidor): la app 1.0.57 no puede leer precios con la API 1.0.58, que ya corre en el servidor con las bases migradas. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor."
 }
