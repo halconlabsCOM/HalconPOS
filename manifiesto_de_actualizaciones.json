@@ -1,45 +1,45 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver release/COMO_PUBLICAR_UNA_VERSION.md.",
-  "latest_version": "1.0.60",
+  "latest_version": "1.0.61",
   "min_version": "1.0.60",
   "is_mandatory": true,
   "release_date": "2026-12-03",
   "release_notes": {
-    "es": "Correcciones: en la venta rápida, si se corta la conexión y se vuelve a cobrar, el servidor reconoce el mismo cobro y no registra la venta dos veces. El libro de cuenta y la impresión personalizada ya no piden datos que no usan; la edición de producto pide los depósitos sólo a quien puede verlos, y «Editar» un producto aparece sólo para quien tiene permiso para editarlo.",
-    "en": "Fixes: in quick sale, if the connection drops and the sale is charged again, the server recognizes the same charge and does not record the sale twice. The account ledger and custom printing no longer request data they do not use; product editing requests warehouses only for users who can see them, and \"Edit\" on a product appears only for users allowed to edit it."
+    "es": "Mantenimiento interno: la aplicación y el servidor usan un solo generador de identificadores de operación. No cambia nada de lo que se ve ni de cómo se trabaja.",
+    "en": "Internal maintenance: the app and the server use a single operation identifier generator. Nothing changes in what you see or how you work."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.60/HalconPOS-1.0.60-universal.apk",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.61/HalconPOS-1.0.61-universal.apk",
       "file_size_mb": 204.2,
-      "sha256": "c845cd5034d611d782983a6de0ff12d6c32e49d7cd17b982818c392fa232bc77",
+      "sha256": "15dd791f77fa63aaaa3e0d4363ac8287a8f7cbe432f8ef96dfde94bc91092668",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.60/HalconPOS-1.0.60-arm64-v8a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.61/HalconPOS-1.0.61-arm64-v8a.apk",
           "file_size_mb": 91.1,
-          "sha256": "3e23d675b6b7e9d0c0e5557cab20ae11634cf8c14c1ec0a693fae40e46a31e1a"
+          "sha256": "59f4d31b47b5fd3dc8b3c31507c91c2ecccb8d6d7bd89217d9c6a72277e95d9f"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.60/HalconPOS-1.0.60-armeabi-v7a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.61/HalconPOS-1.0.61-armeabi-v7a.apk",
           "file_size_mb": 91.2,
-          "sha256": "fbfd5c67685d903e9dc5ac1723b19bd0da89c1dfb7c621fa98e151919105d43d"
+          "sha256": "87f17bb5e556458c55dcc4065f9c6da59f09084bd86ebf722a21aafd86608dae"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.60/HalconPOS-1.0.60-x86_64.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.61/HalconPOS-1.0.61-x86_64.apk",
           "file_size_mb": 92.5,
-          "sha256": "207454e026040689e1b6f18b8f3a716b0a891b3cb7e803e0878ea8e62fb32ccd"
+          "sha256": "4178df8e3d64852704d44f0504c32a304925049710feec496cef8a71e462230d"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.60/HalconPOS-Setup-1.0.60.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.61/HalconPOS-Setup-1.0.61.exe",
       "file_size_mb": 40.4,
-      "sha256": "b9aa7996c3967746e0b8135fd0eb21197d1ab2b3536907a447a9e4dc7cc4c039"
+      "sha256": "7186633a8ead51e8262b11b90f3e52de0b79b16a15a73432a14ef865681eb0ef"
     }
   },
   "_por_que_min_version_sube_ahora": "03/12/2026: decisión del dueño («subir a 1.0.60»; regla del 24/08/2026: está prohibido usar versiones viejas). La 1.0.60 sólo corrige la app (clave de cobro de la venta rápida contra ventas duplicadas, pedidos sólo con permiso en el libro, la impresión personalizada y la edición de producto); el servidor no cambió. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor."
