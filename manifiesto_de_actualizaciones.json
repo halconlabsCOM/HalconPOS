@@ -1,46 +1,46 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver release/COMO_PUBLICAR_UNA_VERSION.md.",
-  "latest_version": "1.0.58",
-  "min_version": "1.0.58",
+  "latest_version": "1.0.59",
+  "min_version": "1.0.59",
   "is_mandatory": true,
-  "release_date": "2026-12-01",
+  "release_date": "2026-12-03",
   "release_notes": {
-    "es": "Precios en dólares: costo en USD con la cotización del día e historia de cotizaciones, recálculo de precios por cotización con vista previa y recargo por producto. Las escalas de precio se llaman Público, Contado, Tarjeta, Online, Mayorista y Distribuidor. Nuevo: presupuestos (guardar el carrito, PDF y convertirlo en venta). Etiquetas rediseñadas: cantidades con − / +, vista previa del rollo y envío a la impresora con progreso.",
-    "en": "Prices in US dollars: USD cost with the day's exchange rate and rate history, repricing by exchange rate with a preview, and a markup per product. Price tiers are now called Retail, Cash, Card, Online, Wholesale and Distributor. New: quotes (save the cart, PDF, and convert it into a sale). Redesigned labels: quantities with − / +, roll preview, and printing with progress."
+    "es": "Correcciones: la pantalla de inicio del celular ya no pide datos que el usuario no puede ver (avisos de inventario y banners). En la venta rápida, si la venta se guardó la app ya no dice «error al guardar» y vacía el carrito para no cobrarla dos veces. En el alta y la edición de producto, quien no puede ver los estantes ve el campo bloqueado y el producto conserva su estante al guardar.",
+    "en": "Fixes: the mobile home screen no longer requests data the user cannot see (inventory alerts and banners). In quick sale, once the sale is saved the app no longer says \"error saving\" and clears the cart so it is not charged twice. When adding or editing a product, users who cannot see racks get the field locked and the product keeps its rack when saved."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.58/HalconPOS-1.0.58-universal.apk",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.59/HalconPOS-1.0.59-universal.apk",
       "file_size_mb": 204.2,
-      "sha256": "a56bf24a885902ec58a3fbf0cb2942477cf9a84bc4e6b5bb00e99cb416a881dd",
+      "sha256": "1c594cda08e23089ebdf2572efb5dee28b1be7142f482b57111356021c62af6b",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.58/HalconPOS-1.0.58-arm64-v8a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.59/HalconPOS-1.0.59-arm64-v8a.apk",
           "file_size_mb": 91.1,
-          "sha256": "ed85be7b020d9742f3b49e208a17afaf5c02a7062a2675a0c8fccb2fc20c0763"
+          "sha256": "4040f98a5719418f0617dfe7465d4dfea2f42a668b9330b20a30fd2c9dc1b0f5"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.58/HalconPOS-1.0.58-armeabi-v7a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.59/HalconPOS-1.0.59-armeabi-v7a.apk",
           "file_size_mb": 91.2,
-          "sha256": "2925a14d2215d84e15794f570623804d0b0cc8beddd5a2efbb0eaf960de29046"
+          "sha256": "f307104501b1eb63faacaed54bba0a588dc4ec37ade7fae131eeeb8b761e15af"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.58/HalconPOS-1.0.58-x86_64.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.59/HalconPOS-1.0.59-x86_64.apk",
           "file_size_mb": 92.5,
-          "sha256": "d6084f640a1df37f8c1fda0724dd5e7599c43f20dab4bd24805eccad563fdd00"
+          "sha256": "7036041c436aac8734ba96da6836395e83220a07deddab9baf05946d84bce41d"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.58/HalconPOS-Setup-1.0.58.exe",
-      "file_size_mb": 40.5,
-      "sha256": "257be808731b80ee8f8f7bf2a9c457f6fbc0869eb5ab349ef754191bd467d22b"
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.59/HalconPOS-Setup-1.0.59.exe",
+      "file_size_mb": 40.4,
+      "sha256": "2f2b7e351cc22a184ee9bfe57e03f30f6d97d267e7a2f9da7493ef823309b5f3"
     }
   },
-  "_por_que_min_version_sube_ahora": "01/12/2026: decisión del dueño, tomada antes de la ventana y confirmada con «desplegar todo». La 1.0.58 renombra las columnas de precio (Público, Contado, Tarjeta, Online, Mayorista, Distribuidor): la app 1.0.57 no puede leer precios con la API 1.0.58, que ya corre en el servidor con las bases migradas. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor."
+  "_por_que_min_version_sube_ahora": "03/12/2026: decisión del dueño («subir a 1.0.59»; regla del 24/08/2026: está prohibido usar versiones viejas). La 1.0.59 sólo corrige la app (inicio sin pedidos sin permiso, venta rápida sin falso «error al guardar», estantes sin permiso que se conservan); el servidor no cambió. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor."
 }
