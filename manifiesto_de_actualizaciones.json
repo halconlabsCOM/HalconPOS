@@ -1,7 +1,7 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver release/COMO_PUBLICAR_UNA_VERSION.md.",
   "latest_version": "1.0.62",
-  "min_version": "1.0.60",
+  "min_version": "1.0.62",
   "is_mandatory": true,
   "release_date": "2026-12-07",
   "release_notes": {
@@ -42,5 +42,5 @@
       "sha256": "455c5b5638116386f59e1d1e0126203c2e99512a96906f9a9b42a24f3d81c426"
     }
   },
-  "_por_que_min_version_sube_ahora": "03/12/2026: decisión del dueño («subir a 1.0.60»; regla del 24/08/2026: está prohibido usar versiones viejas). La 1.0.60 sólo corrige la app (clave de cobro de la venta rápida contra ventas duplicadas, pedidos sólo con permiso en el libro, la impresión personalizada y la edición de producto); el servidor no cambió. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor."
+  "_por_que_min_version_sube_ahora": "07/12/2026: decisión del dueño (despliegue completo de la 1.0.62, «Desplegar todo»). El backend desplegado hoy a las 08:05 exige el desglose de pago en cada venta y ya no lee funds_mapping_key (borrada por el parche payment_method_kind en los cuatro comercios): una app 1.0.61 o anterior no puede vender contra él. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor (sha256 iguales)."
 }
