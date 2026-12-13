@@ -1,45 +1,45 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver release/COMO_PUBLICAR_UNA_VERSION.md.",
-  "latest_version": "1.0.62",
+  "latest_version": "1.0.63",
   "min_version": "1.0.62",
   "is_mandatory": true,
-  "release_date": "2026-12-07",
+  "release_date": "2026-12-13",
   "release_notes": {
-    "es": "Foto del producto: se agrega y se cambia desde la ficha (PC y celular) y se ve en la lista, el punto de venta y el ajuste de stock. Tablero ejecutivo renovado: período «Hoy» con las ventas por hora y la torta de gastos por categoría, sucursal o medio de pago. Configuración › Notificaciones para elegir qué avisos muestra la campana. Los medios de pago tienen tipo (efectivo, virtual, cheque o cuenta corriente) y se agrega el medio «CHEQUE».",
-    "en": "Product photo: add or change it from the product form (PC and phone); it shows in the list, the point of sale and the stock adjustment. Renewed executive dashboard: «Today» period with hourly sales and the expense pie by category, branch or payment method. Settings › Notifications to choose which alerts the bell shows. Payment methods now have a kind (cash, virtual, cheque or current account) and a «CHEQUE» method is added."
+    "es": "Etiqueta de envío para imprimir desde la venta y número de venta en el PDF; columna Código en la lista de ventas; la dirección de envío del cliente por campos (calle, número, piso, localidad y código postal). Correcciones en compras, ventas, caja, productos, contabilidad, catálogos, pagos e inventario.",
+    "en": "Shipping label to print from the sale and sale number on the PDF; Code column in the sales list; the customer shipping address split into fields (street, number, floor, city and postal code). Fixes in purchases, sales, cash register, products, accounting, catalogs, payments and inventory."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.62/HalconPOS-1.0.62-universal.apk",
-      "file_size_mb": 204.9,
-      "sha256": "7b959b87b5d7f3a8511bde3502f99a8ed975f14ba186b89c4e1591ad45df57d0",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.63/HalconPOS-1.0.63-universal.apk",
+      "file_size_mb": 205.4,
+      "sha256": "6249e2b28cd90729dfc17e79de1cbc9af83539d923c40646cc9607a3ff4a5ee4",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.62/HalconPOS-1.0.62-arm64-v8a.apk",
-          "file_size_mb": 91.3,
-          "sha256": "24370c5f4a6a910d18f048662b9ba3406b3f7d99e4c2e69e329c259e212170a8"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.63/HalconPOS-1.0.63-arm64-v8a.apk",
+          "file_size_mb": 91.5,
+          "sha256": "5aef1e2c93728ca56dfcb00238c64eda1920766b38d058a06ed1d82496ba83a7"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.62/HalconPOS-1.0.62-armeabi-v7a.apk",
-          "file_size_mb": 91.5,
-          "sha256": "70bf5fc1d1af8cb4fa2f99a1b10bb20b87afacb5014246561185baefeedf86f3"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.63/HalconPOS-1.0.63-armeabi-v7a.apk",
+          "file_size_mb": 91.6,
+          "sha256": "0a110b0ef0ee4a8c32a8f51ac8b0666c3bc8d295124b8789fc57da5e7ec3de44"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.62/HalconPOS-1.0.62-x86_64.apk",
-          "file_size_mb": 92.7,
-          "sha256": "6615022b68707e66b96d9ca090a9f5db4c06c261309182701ceeb596e347b184"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.63/HalconPOS-1.0.63-x86_64.apk",
+          "file_size_mb": 92.8,
+          "sha256": "9bd2a93bb9b12ac1be28c25ac76d12f5789fbfe49e0a071cc3fb28cc275c7885"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.62/HalconPOS-Setup-1.0.62.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.63/HalconPOS-Setup-1.0.63.exe",
       "file_size_mb": 40.5,
-      "sha256": "455c5b5638116386f59e1d1e0126203c2e99512a96906f9a9b42a24f3d81c426"
+      "sha256": "72b07435385b1c8d7442846c1cba60d6e37473840d83015107f9bc8c467a7861"
     }
   },
   "_por_que_min_version_sube_ahora": "07/12/2026: decisión del dueño (despliegue completo de la 1.0.62, «Desplegar todo»). El backend desplegado hoy a las 08:05 exige el desglose de pago en cada venta y ya no lee funds_mapping_key (borrada por el parche payment_method_kind en los cuatro comercios): una app 1.0.61 o anterior no puede vender contra él. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor (sha256 iguales)."
