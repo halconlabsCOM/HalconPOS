@@ -1,46 +1,46 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-  "latest_version": "1.0.64",
-  "min_version": "1.0.64",
+  "latest_version": "1.0.65",
+  "min_version": "1.0.65",
   "is_mandatory": true,
-  "release_date": "2026-12-13",
+  "release_date": "2026-12-14",
   "release_notes": {
-    "es": "Línea «Sistema HalconPOS» al pie de los tickets y de los PDF; en PC, la devolución deja elegir los números de serie que vuelven; mensajes del servidor en español. Correcciones en caja, bancos, pagos, ventas, compras, stock, contabilidad y personal.",
-    "en": "«Sistema HalconPOS» line at the foot of tickets and PDFs; on PC, returns let you choose which serial numbers come back; server messages in Spanish. Fixes in cash register, banks, payments, sales, purchases, stock, accounting and staff."
+    "es": "Al guardar un producto, aviso cuando el costo es cero, la venta queda por debajo del costo o el costo o el precio dan un salto grande; en la Lista de Stock, tarjeta «Sin stock» con su porcentaje y «Stock bajo» sólo para productos con stock; los PDF A4 y Carta dejan 12 mm a los costados para que la impresora no corte el borde derecho.",
+    "en": "When saving a product, a warning when the cost is zero, the sale price is below cost, or the cost or price jumps sharply; in the Stock List, an «Out of stock» card with its percentage and «Low stock» only for products with stock; A4 and Letter PDFs leave 12 mm at each side so the printer does not cut the right edge."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.64/HalconPOS-1.0.64-universal.apk",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.65/HalconPOS-1.0.65-universal.apk",
       "file_size_mb": 205.5,
-      "sha256": "583b327a5c31a18eeaa9b41139710e53357a1f50a71233fd31e9469ebbe168bc",
+      "sha256": "cd53ffbe6890826d1bc8cdc10ac2d999d14b06ce90277572677be7be5a627a08",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.64/HalconPOS-1.0.64-arm64-v8a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.65/HalconPOS-1.0.65-arm64-v8a.apk",
           "file_size_mb": 91.5,
-          "sha256": "ebe3f67448338f403c4e4fccec02c3d0d1f903ffac6ac63d7443d871c3e45554"
+          "sha256": "e20730b608f059f26dc6c8032881b9ff71ada419ba89be36c9f84d403e682082"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.64/HalconPOS-1.0.64-armeabi-v7a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.65/HalconPOS-1.0.65-armeabi-v7a.apk",
           "file_size_mb": 91.7,
-          "sha256": "e0f3e6465ba702e116d5949776add7466bef6460be1117129d065514cad0eda7"
+          "sha256": "dd4240529f34d68454c73b755603a4880eeec3f2a003c06701773c106026a4f0"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.64/HalconPOS-1.0.64-x86_64.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.65/HalconPOS-1.0.65-x86_64.apk",
           "file_size_mb": 92.9,
-          "sha256": "9d015dd7c83ec820ceb4a4c6594e6defce427d5410d0aff48b7c9ede791fca27"
+          "sha256": "9d52c1be7df24def06deb02a3632951c2562dce146c28876f28b9ac86fd19541"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.64/HalconPOS-Setup-1.0.64.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.65/HalconPOS-Setup-1.0.65.exe",
       "file_size_mb": 40.5,
-      "sha256": "822c6ff5e017db6367965c2253e882016f4e495f76e0307dc935384ff397a5be"
+      "sha256": "5f9b4c72b4754b1a7c9fe719f7909ae209c4b7dd3266fa3ed36235c78a901c1c"
     }
   },
-  "_por_que_min_version_sube_ahora": "13/12/2026: decisión del dueño (despliegue de la 1.0.64, «Sí, publicala»). Los cuatro comercios recibieron hoy a las 22:05 los 2 parches (company.show_system_credit y registros por id: ProcessSaleWithDetailsJSON y journal_entries.source_module sin ADJUSTMENT) y el backend se desplegó a las 22:09. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor (sha256 iguales)."
+  "_por_que_min_version_sube_ahora": "14/12/2026: decisión del dueño («desplegá a producción con min_version»). La 1.0.65 trae la validación de precios, que el backend desplegado hoy a las 14:28 exige al guardar un producto con avisos: una app anterior recibe el rechazo sin saber mostrar los avisos. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor (sha256 iguales)."
 }
