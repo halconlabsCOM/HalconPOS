@@ -1,46 +1,46 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-  "latest_version": "1.0.66",
+  "latest_version": "1.0.67",
   "min_version": "1.0.66",
-  "is_mandatory": true,
+  "is_mandatory": false,
   "release_date": "2026-12-15",
   "release_notes": {
-    "es": "Se puede editar una venta sin factura electrónica (cliente, productos, descuento, envío y pagos), en PC y en el celular: conserva su fecha, su caja y su sucursal; en el punto de venta del celular, una pantalla para ver y corregir el carrito antes de cobrar; la grilla del punto de venta muestra sólo lo que tiene stock y el buscador encuentra también lo agotado.",
-    "en": "A sale without an electronic invoice can be edited (customer, products, discount, shipping and payments), on PC and on the phone: it keeps its date, register and branch; on the phone point of sale, a screen to review and fix the cart before charging; the point of sale grid shows only items in stock and the search also finds sold-out items."
+    "es": "Calculadora de columna nueva, en PC (botón de la barra superior o F10) y en el celular (menú lateral): suma y resta en una sola columna con notas por renglón, IVA, costo y margen, e historial guardado en el equipo. Incluye lo de la 1.0.66: editar una venta sin factura electrónica, ver y corregir el carrito en el celular antes de cobrar y la grilla del punto de venta sólo con stock.",
+    "en": "New column calculator, on PC (top bar button or F10) and on the phone (side menu): add and subtract in a single column with a note per line, VAT, cost and margin, and a history kept on the device. Includes 1.0.66: editing a sale without an electronic invoice, reviewing and fixing the cart on the phone before charging, and the point of sale grid showing only items in stock."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.66/HalconPOS-1.0.66-universal.apk",
-      "file_size_mb": 205.9,
-      "sha256": "dc0a80746add04fb28729225ff9ab64e766704cb0ac4d44d241182f948156b3c",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.67/HalconPOS-1.0.67-universal.apk",
+      "file_size_mb": 206.4,
+      "sha256": "7fdc9df340fdd6f230628b34c4364fdbb26dfb176afa98fba73681f8ecfba825",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.66/HalconPOS-1.0.66-arm64-v8a.apk",
-          "file_size_mb": 91.6,
-          "sha256": "aca40721356d249669102f61c043901f7404678d35a8d98d982f808e6ec857bd"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.67/HalconPOS-1.0.67-arm64-v8a.apk",
+          "file_size_mb": 91.8,
+          "sha256": "b2ac4b61a12bdde6192d9b1e0e7139eb814b59debf170156b4f81b8304e65eb1"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.66/HalconPOS-1.0.66-armeabi-v7a.apk",
-          "file_size_mb": 91.8,
-          "sha256": "8717853c58f6a6bf4c92cc4faab2c895fc3611e1d3ea33d55c00c5d12c1bc621"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.67/HalconPOS-1.0.67-armeabi-v7a.apk",
+          "file_size_mb": 92.0,
+          "sha256": "ab131ffeeddb7b431284896b0c0364d18d1f85e6c924c89fc2f412b7fb878a7f"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.66/HalconPOS-1.0.66-x86_64.apk",
-          "file_size_mb": 93.0,
-          "sha256": "dff5ba7c0aeca9a306a25e91ffe60ea2950fc5b1464fa23cd5c595c824fe26f4"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.67/HalconPOS-1.0.67-x86_64.apk",
+          "file_size_mb": 93.2,
+          "sha256": "9c8c4891591e4be18d286c3abd7198f70e25c2cd56cb9e935db9703b6de2f300"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.66/HalconPOS-Setup-1.0.66.exe",
-      "file_size_mb": 40.6,
-      "sha256": "90d2a485be1f1b15c1f9caf2f4aabd6877a0efb86d48236d94be1c32b2be5bfd"
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.67/HalconPOS-Setup-1.0.67.exe",
+      "file_size_mb": 40.7,
+      "sha256": "401569486e44aaf958600ec209d0bfa22c1eab45cc40f4d7c1214570487cc723"
     }
   },
-  "_por_que_min_version_sube_ahora": "15/12/2026: decisión del dueño. El backend desplegado hoy a las 18:28 cambia la edición de ventas: una app anterior manda la hora de la edición y recibe un rechazo. Sube después de publicar los cinco binarios y verificar sus descargas desde el servidor (sha256 iguales)."
+  "_por_que_min_version_sube_ahora": "15/12/2026: decisión del dueño. min_version se queda en 1.0.66 (la que exige el backend desplegado hoy a las 18:28 para editar ventas); la 1.0.67 sólo suma la calculadora, no cambia el servidor y se ofrece como actualización opcional."
 }
