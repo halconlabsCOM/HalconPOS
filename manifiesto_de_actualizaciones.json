@@ -1,45 +1,45 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-  "latest_version": "1.0.69",
+  "latest_version": "1.0.70",
   "min_version": "1.0.69",
-  "is_mandatory": true,
-  "release_date": "2026-12-16",
+  "is_mandatory": false,
+  "release_date": "2026-12-18",
   "release_notes": {
-    "es": "Al guardar un producto en PC, el cartel «Guardando producto…» ya no queda girando por los precios. El margen de ganancia es libre: los precios que suben mucho no preguntan más. La ficha dice cuánto ganás o perdés por unidad en cada precio, y si alguno queda por debajo del costo te avisa cuánto perdés antes de guardar; vos decidís. La Lista de Stock carga y se ordena más rápido.",
-    "en": "When saving a product on PC, the \"Saving product…\" notice no longer keeps spinning because of prices. Profit margin is free: large price increases no longer ask. The product form shows how much you gain or lose per unit on each price, and if a price is below cost it tells you the loss before saving; you decide. The Stock List loads and sorts faster."
+    "es": "Los reportes PDF largos (por ejemplo, el Estado de Situación de un año) ya no congelan la app: se ve «Generando PDF…», se avisa si pasa de 100 hojas y el visor abre enseguida. La Lista de Stock en el celular tiene una pantalla nueva, más clara, y el modo oscuro ya no muestra fondos blancos. En PC, buscar y ordenar productos responde más rápido.",
+    "en": "Long PDF reports (for example, a full-year Business Status) no longer freeze the app: it shows «Generating PDF…», warns when the report exceeds 100 pages and the viewer opens right away. The mobile Stock List has a new, clearer screen and dark mode no longer shows white backgrounds. On PC, searching and sorting products is faster."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.69/HalconPOS-1.0.69-universal.apk",
-      "file_size_mb": 205.6,
-      "sha256": "a05833dea9a3b725322a2750761c31ed62d3809a816ea57ae8811743c05a3c2e",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-universal.apk",
+      "file_size_mb": 205.8,
+      "sha256": "bcb62906f43f9a43a983e50674ce61da5d9102cf829011fc83bb9e7360398889",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.69/HalconPOS-1.0.69-arm64-v8a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-arm64-v8a.apk",
           "file_size_mb": 91.6,
-          "sha256": "52eb3e0a4741734d5d13f01484aef454947bc241084e6c76954f81ac722495a6"
+          "sha256": "60352b76f63f94159ca82a00cb1a79a53c3dd33368e3275a9c459c35b7cda42e"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.69/HalconPOS-1.0.69-armeabi-v7a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-armeabi-v7a.apk",
           "file_size_mb": 91.8,
-          "sha256": "f28fdfb0f0da1bfa987baa9e21a2da66b53998d71313a0de2022ef8389086c7c"
+          "sha256": "f4b206e1195b485703e65bb8fa1f67eb4905a2024ca4d42fbed74ce5e792c631"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.69/HalconPOS-1.0.69-x86_64.apk",
-          "file_size_mb": 92.9,
-          "sha256": "7bb94de90a69cac102b4c91aa187eb43399cf286be14700c0bc44adda8dcba70"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-x86_64.apk",
+          "file_size_mb": 93.0,
+          "sha256": "2b37b841c049d8bd1bac609096e5a1d659d5808eb569f1910e0cac364a3df60a"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.69/HalconPOS-Setup-1.0.69.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-Setup-1.0.70.exe",
       "file_size_mb": 40.6,
-      "sha256": "e65e12029eede638d59c7b1f3d0446553e2e238ca8d9c5de4dd48bb0ad986f6c"
+      "sha256": "9deafb17cc2bcdc1dab156daf5e7cc977fc1df0b5d124c27e79c76090d0d35d3"
     }
   },
   "_por_que_min_version_sube_ahora": "16/12/2026: decisión del dueño. La 1.0.69 es obligatoria para que todos, en PC y en el celular, tengan el arreglo del guardado de productos y el mismo aviso de pérdida."
