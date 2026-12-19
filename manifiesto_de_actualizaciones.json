@@ -38,8 +38,8 @@
     },
     "windows": {
       "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-Setup-1.0.71.exe",
-      "file_size_mb": 40.5,
-      "sha256": "dafa85546a154efdf7e4b1a48e50ee49a77aaa06a11b1a77c6beec0b084bfa5f"
+      "file_size_mb": 40.7,
+      "sha256": "17c210da39a44ff6bfb64f75eea8a55aa832e7b2fa45e4c504e2a18475db6ffd"
     }
   },
   "_por_que_min_version_sube_ahora": "19/12/2026: decisión del dueño. La 1.0.71 es obligatoria para que todos, en PC y en el celular, usen la auditoría de inventario nueva y su informe por sucursal y de todo el comercio."
