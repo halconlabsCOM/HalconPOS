@@ -1,46 +1,46 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-  "latest_version": "1.0.70",
-  "min_version": "1.0.69",
-  "is_mandatory": false,
-  "release_date": "2026-12-18",
+  "latest_version": "1.0.71",
+  "min_version": "1.0.71",
+  "is_mandatory": true,
+  "release_date": "2026-12-19",
   "release_notes": {
-    "es": "Los reportes PDF largos (por ejemplo, el Estado de Situación de un año) ya no congelan la app: se ve «Generando PDF…», se avisa si pasa de 100 hojas y el visor abre enseguida. La Lista de Stock en el celular tiene una pantalla nueva, más clara, y el modo oscuro ya no muestra fondos blancos. En PC, buscar y ordenar productos responde más rápido.",
-    "en": "Long PDF reports (for example, a full-year Business Status) no longer freeze the app: it shows «Generating PDF…», warns when the report exceeds 100 pages and the viewer opens right away. The mobile Stock List has a new, clearer screen and dark mode no longer shows white backgrounds. On PC, searching and sorting products is faster."
+    "es": "La auditoría de inventario es nueva: lista con filtros por sucursal, fecha y estado; ficha de conteo con el avance, los faltantes y sobrantes y el balance al costo; e informe de una auditoría, de una sucursal o de todo el comercio, con gráficos de pérdidas, los productos con faltante repetido, y exportación a PDF y Excel. En PC y en el celular.",
+    "en": "Inventory audits are new: a list with filters by branch, date and status; a count sheet showing progress, shortages, surpluses and the net balance at cost; and a report for one audit, one branch or the whole business, with loss charts, repeatedly missing products, and PDF and Excel export. On PC and mobile."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-universal.apk",
-      "file_size_mb": 205.8,
-      "sha256": "bcb62906f43f9a43a983e50674ce61da5d9102cf829011fc83bb9e7360398889",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-1.0.71-universal.apk",
+      "file_size_mb": 205.7,
+      "sha256": "33e98b2db517f11261050df12655ac0763193679b3afaeb0f83e7444198a6391",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-arm64-v8a.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-1.0.71-arm64-v8a.apk",
           "file_size_mb": 91.6,
-          "sha256": "60352b76f63f94159ca82a00cb1a79a53c3dd33368e3275a9c459c35b7cda42e"
+          "sha256": "1b93c9f08b9bf5aba854a333e023b52f7c7eb058714e7ab3e9f0ab4b2a2b3d22"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-armeabi-v7a.apk",
-          "file_size_mb": 91.8,
-          "sha256": "f4b206e1195b485703e65bb8fa1f67eb4905a2024ca4d42fbed74ce5e792c631"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-1.0.71-armeabi-v7a.apk",
+          "file_size_mb": 91.7,
+          "sha256": "f705c87b64a54f8aaa26e7d158a68384b6b330c130a97525afeb4855ccc93ca6"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-1.0.70-x86_64.apk",
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-1.0.71-x86_64.apk",
           "file_size_mb": 93.0,
-          "sha256": "2b37b841c049d8bd1bac609096e5a1d659d5808eb569f1910e0cac364a3df60a"
+          "sha256": "236eba4cba4cf925fea8789f63c85c6007dc7d0ef4351f4dfe7f6a5ad42f11f5"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.70/HalconPOS-Setup-1.0.70.exe",
-      "file_size_mb": 40.6,
-      "sha256": "9deafb17cc2bcdc1dab156daf5e7cc977fc1df0b5d124c27e79c76090d0d35d3"
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.71/HalconPOS-Setup-1.0.71.exe",
+      "file_size_mb": 40.5,
+      "sha256": "dafa85546a154efdf7e4b1a48e50ee49a77aaa06a11b1a77c6beec0b084bfa5f"
     }
   },
-  "_por_que_min_version_sube_ahora": "16/12/2026: decisión del dueño. La 1.0.69 es obligatoria para que todos, en PC y en el celular, tengan el arreglo del guardado de productos y el mismo aviso de pérdida."
+  "_por_que_min_version_sube_ahora": "19/12/2026: decisión del dueño. La 1.0.71 es obligatoria para que todos, en PC y en el celular, usen la auditoría de inventario nueva y su informe por sucursal y de todo el comercio."
 }
