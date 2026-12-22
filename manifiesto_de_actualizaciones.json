@@ -1,45 +1,45 @@
 {
   "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-  "latest_version": "1.0.72",
+  "latest_version": "1.0.73",
   "min_version": "1.0.71",
   "is_mandatory": true,
-  "release_date": "2026-12-21",
+  "release_date": "2026-12-22",
   "release_notes": {
-    "es": "Caja general del dueño: el efectivo que sale de los cajones tiene su propia caja, con aporte y retiro del dueño, conteo, cierre semestral y anual, y libro con filtros, PDF y Excel; al cerrar el cajón se puede retirar a la Caja general, y gastos, compras y sueldos pueden pagarse desde ella. Transferencias: listas de envío por escaneo, un modo aparte. En el celular, nuevas pantallas de Almacenes, producto, contraseña, ficha del cliente, configuración de empresa, impresión de factura, impuestos y auditoría de inventario.",
-    "en": "Owner's general cash: cash taken out of the registers has its own box, with owner contributions and withdrawals, counts, half-year and year-end closes, and a ledger with filters, PDF and Excel; closing a register can move cash to it, and expenses, purchases and payroll can be paid from it. Transfers: scan-based shipping lists, a separate mode. On mobile, redesigned screens for warehouses, product, password, customer card, company settings, invoice printing, taxes and inventory audit."
+    "es": "Celular: el Menú Principal ordenado como en la PC y el Inicio con una tarjeta de turno (usuario, rol, sucursal y caja). Calculadora con teclas más grandes y colores por tipo de tecla. Nueva reposición automática del depósito a los locales: arma una transferencia pendiente según ventas y novedades. Configuración: guardar ya no borra la cuenta de ventas. Comandas: quien administra la configuración puede editar el plano del salón en la PC. Correcciones en el filtro de sucursal.",
+    "en": "Mobile: the Main Menu is ordered like on PC and Home shows a shift card (user, role, branch and register). Calculator with larger keys and colors per key type. New automatic replenishment from the warehouse to the stores: it builds a pending transfer from sales and new arrivals. Settings: saving no longer clears the sales account. Dining: users who manage settings can edit the floor plan on PC. Branch filter fixes."
   },
   "platforms": {
     "android": {
       "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.72/HalconPOS-1.0.72-universal.apk",
-      "file_size_mb": 208.0,
-      "sha256": "447cf01da4e79eb831d2131e5cc71f702dbfbee9ce173adfde258d705bb485e4",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.73/HalconPOS-1.0.73-universal.apk",
+      "file_size_mb": 208.5,
+      "sha256": "8f250c0be48dcacf32d6977269e2afb86634a1775e76338e412c90a4aa73a55e",
       "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
       "abis": {
         "arm64-v8a": {
           "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.72/HalconPOS-1.0.72-arm64-v8a.apk",
-          "file_size_mb": 92.3,
-          "sha256": "ef5cc881f3eadba148c9c54515499c83d74fbce0d567ec73da2ed56c2b4bcc2c"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.73/HalconPOS-1.0.73-arm64-v8a.apk",
+          "file_size_mb": 92.5,
+          "sha256": "6da71b5c4ac09c0fbab7901bdbe04f3b973ebda8da16117bb44d85f643a610f7"
         },
         "armeabi-v7a": {
           "_para": "Equipos de 32 bits, mas viejos.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.72/HalconPOS-1.0.72-armeabi-v7a.apk",
-          "file_size_mb": 92.5,
-          "sha256": "fd41742127f0a44989acdd5bbd04ae4e003900cef22f7f5fae66277db4c9207f"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.73/HalconPOS-1.0.73-armeabi-v7a.apk",
+          "file_size_mb": 92.7,
+          "sha256": "e1dac6611c3a21b06d081cd34dc85e17572df248b409637c9f79160aa195e8ab"
         },
         "x86_64": {
           "_para": "Emuladores de Android en PC.",
-          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.72/HalconPOS-1.0.72-x86_64.apk",
-          "file_size_mb": 93.7,
-          "sha256": "44d4906bc0ae4bf74e6a5e0be1425abeeb857a31e69606b62ceedb3c924b2733"
+          "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.73/HalconPOS-1.0.73-x86_64.apk",
+          "file_size_mb": 93.8,
+          "sha256": "b2a052a23c41aa4445cc1608bc8a1c13e200ebe891c41e6335aa4d06c3a6ac30"
         }
       }
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.72/HalconPOS-Setup-1.0.72.exe",
-      "file_size_mb": 40.9,
-      "sha256": "973ebf5677c3499dccebcbfef612d92fc651920fb6f4ecac368a1b60ce98d509"
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.73/HalconPOS-Setup-1.0.73.exe",
+      "file_size_mb": 41.0,
+      "sha256": "997999641aa62f78ad51baebec573791dd028ee31c22e7557ae82fefb9f49da6"
     }
   },
   "_por_que_min_version_sube_ahora": "19/12/2026: decisión del dueño. La 1.0.71 es obligatoria para que todos, en PC y en el celular, usen la auditoría de inventario nueva y su informe por sucursal y de todo el comercio."
