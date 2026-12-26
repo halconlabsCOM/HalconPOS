@@ -1,45 +1,45 @@
 {
     "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-    "latest_version": "1.0.77",
+    "latest_version": "1.0.78",
     "min_version": "1.0.75",
     "is_mandatory": true,
     "release_date": "2026-12-25",
     "release_notes": {
-        "es": "El cobro de la venta tiene el mismo diseño en todas las pantallas: Añadir Ventas del celular ahora muestra arriba el total, lo recibido y el vuelto (o lo que falta cobrar), y cada medio de pago va en su renglón y se quita con la «×», igual que en PC y en la Venta Rápida.",
-        "en": "Sale payment looks the same on every sale screen: mobile Add Sale now shows the total, the amount received and the change (or what is still due) at the top, and each payment method has its own row and is removed with the «×», as on PC and in Quick Sale."
+        "es": "En la PC, Transferencias → Distribución de Stock (Generador Masivo): la lista de productos se recorre con las flechas ↑ y ↓ del teclado; Enter lleva a la cantidad a enviar y Esc vuelve a la lista. Además, al pasar rápido de un producto a otro ya no puede quedar el stock de uno bajo el nombre de otro.",
+        "en": "On PC, Transfers → Stock Distribution (Bulk Generator): move through the product list with the ↑ and ↓ keys; Enter goes to the quantity to send and Esc returns to the list. Also, when switching quickly between products, the stock of one can no longer stay under the name of another."
     },
     "platforms": {
         "android": {
             "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.77/HalconPOS-1.0.77-universal.apk",
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-universal.apk",
             "file_size_mb": 208.7,
-            "sha256": "504dd36c1b090f55cd53e4ace64f70bf257daa246dca274ffa1ecaac27ad81af",
+            "sha256": "4e135c1f68a7a8f34bcc709d8bf574659d69103961b082881aee50702a31121f",
             "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
             "abis": {
                 "arm64-v8a": {
                     "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.77/HalconPOS-1.0.77-arm64-v8a.apk",
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-arm64-v8a.apk",
                     "file_size_mb": 92.6,
-                    "sha256": "d51fb957473395e95ecf5a02de8f0746853d4b29666faba07b5bff3cd0848393"
+                    "sha256": "8f837eea0fe9633d95711a4afa65730116dd9b31f1b8924a937d07c592b35de3"
                 },
                 "armeabi-v7a": {
                     "_para": "Equipos de 32 bits, mas viejos.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.77/HalconPOS-1.0.77-armeabi-v7a.apk",
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-armeabi-v7a.apk",
                     "file_size_mb": 92.8,
-                    "sha256": "46da707797f7978262ea417ae6a82b1fc3c97fd9dcf8abcf949a9f69ae1fec8b"
+                    "sha256": "f5af985c970c9be82b8a73771e48bce408c942e166f41aad1c8589a65668664c"
                 },
                 "x86_64": {
                     "_para": "Emuladores de Android en PC.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.77/HalconPOS-1.0.77-x86_64.apk",
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-x86_64.apk",
                     "file_size_mb": 93.9,
-                    "sha256": "b64b39074c7b71bb5cf923359b6818d4561dcdcf4108291644dbbfafd57a4b58"
+                    "sha256": "1c0df9c5c76b4ed7bef914d42c458574a9b1d7f46a89daf01b75381f4754d95b"
                 }
             }
         },
         "windows": {
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.77/HalconPOS-Setup-1.0.77.exe",
-            "file_size_mb": 41.0,
-            "sha256": "f55f3921071a664f19ac67687dc46c12a921fb277f4742e0e3590592326c8fd9"
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-Setup-1.0.78.exe",
+            "file_size_mb": 40.9,
+            "sha256": "9f3cbcb4560608d006585257a38ed0d60993f23a1884317ca7a7d20faf5e937a"
         }
     },
     "_por_que_min_version_sube_ahora": "23/12/2026: decisión del dueño. La 1.0.75 es obligatoria porque la corrección de inventario cambia también la vía por SQL directo: una PC sin actualizar seguiría borrando lo vendido entre el conteo y el cierre de la auditoría."
