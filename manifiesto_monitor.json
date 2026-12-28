@@ -1,0 +1,16 @@
+{
+  "latest_version": "2.0.1",
+  "min_version": "2.0.0",
+  "is_mandatory": false,
+  "release_date": "2026-12-28",
+  "release_notes": {
+    "es": "• Reconexión por ONVIF cuando la entrada común de la cámara no deja\n• Actualización automática desde la propia app\n• Arreglos varios"
+  },
+  "platforms": {
+    "android": {
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.1/halcon-monitor-2.0.1.apk",
+      "file_size_mb": 61,
+      "sha256": "21f62bfed84dfc083008f586d1ac3f01b22bc564b771626df6273fd48bd01222"
+    }
+  }
+}
