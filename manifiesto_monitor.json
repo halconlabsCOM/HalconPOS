@@ -11,6 +11,11 @@
       "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.1/halcon-monitor-2.0.1.apk",
       "file_size_mb": 61,
       "sha256": "21f62bfed84dfc083008f586d1ac3f01b22bc564b771626df6273fd48bd01222"
+    },
+    "windows": {
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.1/HalconMonitor-Setup-2.0.1.exe",
+      "file_size_mb": 145,
+      "sha256": "b9b49f2db1d26c4d63273e8ce5388e24d6e0584e9f0d468a9324490571fc4e18"
     }
   }
 }
