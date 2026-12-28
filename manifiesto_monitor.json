@@ -13,9 +13,9 @@
       "sha256": "4b3a0d5410c2a970dcb50ab293552736fd677a163bf82766c1f52be8c1539346"
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.1/HalconMonitor-Setup-2.0.1.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.2/HalconMonitor-Setup-2.0.2.exe",
       "file_size_mb": 145,
-      "sha256": "b9b49f2db1d26c4d63273e8ce5388e24d6e0584e9f0d468a9324490571fc4e18"
+      "sha256": "f99a164364bfaa0a6285246399b6b8d1822b293e320216a25e413efc5f019e4f"
     }
   }
 }
