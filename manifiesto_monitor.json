@@ -1,21 +1,21 @@
 {
-  "latest_version": "2.0.2",
+  "latest_version": "2.0.3",
   "min_version": "2.0.0",
   "is_mandatory": false,
   "release_date": "2026-12-28",
   "release_notes": {
-    "es": "• Versión de prueba del auto-update\n• Mismo contenido que la 2.0.1"
+    "es": "• En el celular, «¿Cuál es tu cámara?» muestra la miniatura en vivo de cada cámara; se elige tocándola, sin tipear el número de serie\n• «Probar una cámara»: cada tarjeta guarda su propia clave por dirección IP"
   },
   "platforms": {
     "android": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.2/halcon-monitor-2.0.2.apk",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.3/halcon-monitor-2.0.3.apk",
       "file_size_mb": 61,
-      "sha256": "4b3a0d5410c2a970dcb50ab293552736fd677a163bf82766c1f52be8c1539346"
+      "sha256": "50387a3bcef5e47bbc375ff187031c72a8a43a4b91355a67ab0a397ddaa16bbd"
     },
     "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.2/HalconMonitor-Setup-2.0.2.exe",
+      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.3/HalconMonitor-Setup-2.0.3.exe",
       "file_size_mb": 145,
-      "sha256": "f99a164364bfaa0a6285246399b6b8d1822b293e320216a25e413efc5f019e4f"
+      "sha256": "cdf6977acce8fd98992206a4368b86904a454f8d005aeeadcb8bcfefca29c350"
     }
   }
 }
