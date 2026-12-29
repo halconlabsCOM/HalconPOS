@@ -1,45 +1,45 @@
 {
     "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-    "latest_version": "1.0.78",
+    "latest_version": "1.0.79",
     "min_version": "1.0.75",
     "is_mandatory": true,
-    "release_date": "2026-12-25",
+    "release_date": "2026-12-28",
     "release_notes": {
-        "es": "En la PC, Transferencias → Distribución de Stock (Generador Masivo): la lista de productos se recorre con las flechas ↑ y ↓ del teclado; Enter lleva a la cantidad a enviar y Esc vuelve a la lista. Además, al pasar rápido de un producto a otro ya no puede quedar el stock de uno bajo el nombre de otro.",
-        "en": "On PC, Transfers → Stock Distribution (Bulk Generator): move through the product list with the ↑ and ↓ keys; Enter goes to the quantity to send and Esc returns to the list. Also, when switching quickly between products, the stock of one can no longer stay under the name of another."
+        "es": "Agregar y editar producto, más simple en la PC y en el celular: el costo se carga en pesos o en dólares y el otro se calcula con la cotización configurada. Al editar, cambiar el costo recalcula la ganancia y no toca el precio de venta. En la PC, la ventana se puede agrandar y las listas desplegables son nuevas. Además: en el Kardex ya no se pierde el Enter o el lector si se usa antes de que cargue el catálogo, y en el celular «Elegí la caja» entra en la pantalla con el teclado abierto.",
+        "en": "Add and edit product, simpler on PC and phone: enter the cost in local currency or in dollars and the other one is calculated with the configured exchange rate. When editing, changing the cost recalculates the markup and does not touch the sale price. On PC, the window can be resized and dropdown lists are new. Also: in the Kardex, Enter or the scanner is no longer lost if used before the catalog loads, and on phones \"Choose the register\" fits the screen with the keyboard open."
     },
     "platforms": {
         "android": {
             "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-universal.apk",
-            "file_size_mb": 208.7,
-            "sha256": "4e135c1f68a7a8f34bcc709d8bf574659d69103961b082881aee50702a31121f",
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-universal.apk",
+            "file_size_mb": 208.6,
+            "sha256": "de0a0c9aa7966b268e072985438d8e135a1e3f9b7014a7562aa30b2dbc9450a1",
             "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
             "abis": {
                 "arm64-v8a": {
                     "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-arm64-v8a.apk",
-                    "file_size_mb": 92.6,
-                    "sha256": "8f837eea0fe9633d95711a4afa65730116dd9b31f1b8924a937d07c592b35de3"
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-arm64-v8a.apk",
+                    "file_size_mb": 92.5,
+                    "sha256": "0265829d78897ed3492563fc097705bf4e8cc7839579f32c9f2d01c40f068a11"
                 },
                 "armeabi-v7a": {
                     "_para": "Equipos de 32 bits, mas viejos.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-armeabi-v7a.apk",
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-armeabi-v7a.apk",
                     "file_size_mb": 92.8,
-                    "sha256": "f5af985c970c9be82b8a73771e48bce408c942e166f41aad1c8589a65668664c"
+                    "sha256": "334cd7561155e68bce8a1bb3416922cbd80ffc0399b3de606b07e592004f00ed"
                 },
                 "x86_64": {
                     "_para": "Emuladores de Android en PC.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-1.0.78-x86_64.apk",
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-x86_64.apk",
                     "file_size_mb": 93.9,
-                    "sha256": "1c0df9c5c76b4ed7bef914d42c458574a9b1d7f46a89daf01b75381f4754d95b"
+                    "sha256": "c79109950c1e1b78d974856a64787d1000667974b4de6278d5ed8e683faa0f22"
                 }
             }
         },
         "windows": {
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.78/HalconPOS-Setup-1.0.78.exe",
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-Setup-1.0.79.exe",
             "file_size_mb": 40.9,
-            "sha256": "9f3cbcb4560608d006585257a38ed0d60993f23a1884317ca7a7d20faf5e937a"
+            "sha256": "28bde855a3d0658fc3cc169132b4beea79919b82533a05e34bd00e3ace68b642"
         }
     },
     "_por_que_min_version_sube_ahora": "23/12/2026: decisión del dueño. La 1.0.75 es obligatoria porque la corrección de inventario cambia también la vía por SQL directo: una PC sin actualizar seguiría borrando lo vendido entre el conteo y el cierre de la auditoría."
