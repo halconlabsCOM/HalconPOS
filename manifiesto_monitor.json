@@ -1,21 +1,21 @@
 {
-  "latest_version": "2.0.3",
-  "min_version": "2.0.0",
-  "is_mandatory": false,
-  "release_date": "2026-12-28",
-  "release_notes": {
-    "es": "• En el celular, «¿Cuál es tu cámara?» muestra la miniatura en vivo de cada cámara; se elige tocándola, sin tipear el número de serie\n• «Probar una cámara»: cada tarjeta guarda su propia clave por dirección IP"
-  },
-  "platforms": {
-    "android": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.3/halcon-monitor-2.0.3.apk",
-      "file_size_mb": 61,
-      "sha256": "50387a3bcef5e47bbc375ff187031c72a8a43a4b91355a67ab0a397ddaa16bbd"
-    },
-    "windows": {
-      "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.3/HalconMonitor-Setup-2.0.3.exe",
-      "file_size_mb": 145,
-      "sha256": "cdf6977acce8fd98992206a4368b86904a454f8d005aeeadcb8bcfefca29c350"
-    }
-  }
+    "latest_version":  "2.0.20",
+    "min_version":  "2.0.0",
+    "is_mandatory":  false,
+    "release_date":  "2026-12-29",
+    "release_notes":  {
+                          "es":  "• En corrido se ve con el video liviano: menos cortes en los locales\n• Ya no aparecen las imágenes rosas o blancas\n• Izquierda y derecha mueven la cámara como se ve\n• Si cierran la app en el teléfono del local, vuelve sola\n• La IP y el código se escriben sin puntos ni guiones, o se escanea el QR\n• La app del celular pide una clave de 6 números"
+                      },
+    "platforms":  {
+                      "android":  {
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.20/halcon-monitor-2.0.20.apk",
+                                      "file_size_mb":  35,
+                                      "sha256":  "8d64b5f1e8ee30b3783471af01c0a7734804012109ba29e99bae436125eac044"
+                                  },
+                      "windows":  {
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.20/HalconMonitor-Setup-2.0.20.exe",
+                                      "file_size_mb":  130,
+                                      "sha256":  "53d93d2c84ef426e34620f888e68a93ae75e1470b8b7d23e398813c9d412aeeb"
+                                  }
+                  }
 }
