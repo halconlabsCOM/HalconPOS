@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.21",
+    "latest_version":  "2.0.22",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-29",
     "release_notes":  {
-                          "es":  "• En corrido se ve con el video liviano: menos cortes en los locales\n• Ya no aparecen las imágenes rosas o blancas\n• Izquierda y derecha mueven la cámara como se ve\n• Si cierran la app en el teléfono del local, vuelve sola\n• La IP y el código se escriben sin puntos ni guiones, o se escanea el QR\n• La app del celular pide una clave de 6 números"
+                          "es":  "• Pedile a la IA que mire una cámara: «revisá el local 37, ¿están vendiendo?»\n• Marca sola las posibles ventas, con su video, para que las confirmes en «Revisar»\n• Anota a quién atiende cada vendedor aunque no esté marcada la caja\n• Al actualizar en la PC, el vigía se detiene y vuelve solo"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.21/halcon-monitor-2.0.21.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.22/halcon-monitor-2.0.22.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "550d9213b0408d11051941d4ba81dfbd01fc6aab05d814af70258b3389d48c98"
+                                      "sha256":  "f8f97f02812e96a5dfd7de76094226b1729ef6d30e9120e37bbaf0594bddd1af"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.21/HalconMonitor-Setup-2.0.21.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.22/HalconMonitor-Setup-2.0.22.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "46208e4a0f47d1a7d79809389406ae4c7b302504a8b967cc0276a30138574b00"
+                                      "sha256":  "21c9ba02205727705b866dd80fa56aa62bec26e78d47d1f947021c5becfca096"
                                   }
                   }
 }
