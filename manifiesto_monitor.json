@@ -1,5 +1,5 @@
 {
-    "latest_version":  "2.0.20",
+    "latest_version":  "2.0.21",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-29",
@@ -8,14 +8,14 @@
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.20/halcon-monitor-2.0.20.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.21/halcon-monitor-2.0.21.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "8d64b5f1e8ee30b3783471af01c0a7734804012109ba29e99bae436125eac044"
+                                      "sha256":  "550d9213b0408d11051941d4ba81dfbd01fc6aab05d814af70258b3389d48c98"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.20/HalconMonitor-Setup-2.0.20.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.21/HalconMonitor-Setup-2.0.21.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "53d93d2c84ef426e34620f888e68a93ae75e1470b8b7d23e398813c9d412aeeb"
+                                      "sha256":  "46208e4a0f47d1a7d79809389406ae4c7b302504a8b967cc0276a30138574b00"
                                   }
                   }
 }
