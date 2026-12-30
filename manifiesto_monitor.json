@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.23",
+    "latest_version":  "2.0.24",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-29",
     "release_notes":  {
-                          "es":  "• Decile a la IA «esto es una venta»: guarda el video y las capturas seguidas como ejemplo\n• Pedile que mire una cámara: «revisá el local 37, ¿están vendiendo?»\n• Marca sola las posibles ventas, con su video, para que las confirmes en «Revisar»"
+                          "es":  "• Pantalla nueva «Posibles ventas», en la PC y el celular: tres capturas, el video y botones para decir cómo pagó\n• Se filtran por local, y en la PC también por día\n• Marcá una venta que faltó: el video se trae de la memoria de la cámara"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.23/halcon-monitor-2.0.23.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.24/halcon-monitor-2.0.24.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "db80127b4e6a8a9d8e8cba756a1b602f5097fae90310ce72a33d1886444439ab"
+                                      "sha256":  "d2f2e0b256d2f3954bb4c8a631e6d6103755c407d5a58e7b954b3430ce9ee122"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.23/HalconMonitor-Setup-2.0.23.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.24/HalconMonitor-Setup-2.0.24.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "79900a2345b29ebd9f4d4d67487f82658d93409d526fe61f3096595a5c505a4e"
+                                      "sha256":  "5c6736b66809f66f425fa60113f2066d59dcaf0920bed44671c67bf5c5be765e"
                                   }
                   }
 }
