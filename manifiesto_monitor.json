@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.24",
+    "latest_version":  "2.0.25",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
-    "release_date":  "2026-12-29",
+    "release_date":  "2026-12-30",
     "release_notes":  {
-                          "es":  "• Pantalla nueva «Posibles ventas», en la PC y el celular: tres capturas, el video y botones para decir cómo pagó\n• Se filtran por local, y en la PC también por día\n• Marcá una venta que faltó: el video se trae de la memoria de la cámara"
+                          "es":  "• Cada posible venta guarda hasta tres fotos del momento en que alguien tiene el producto en la mano, antes de la bolsa\n• Con los locales conectados, busca la foto nítida en la memoria de la cámara\n• Todavía no se ven en la pantalla: llega en una próxima versión"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.24/halcon-monitor-2.0.24.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.25/halcon-monitor-2.0.25.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "d2f2e0b256d2f3954bb4c8a631e6d6103755c407d5a58e7b954b3430ce9ee122"
+                                      "sha256":  "0fb86e2b547621a3bac65adbce93221e4b43852191c7a511fd6e473348602e44"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.24/HalconMonitor-Setup-2.0.24.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.25/HalconMonitor-Setup-2.0.25.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "5c6736b66809f66f425fa60113f2066d59dcaf0920bed44671c67bf5c5be765e"
+                                      "sha256":  "93f5f6cc27ce05bfda8ca50c9a4bd87dc4049dcf967a8eef913289ba6ce69c45"
                                   }
                   }
 }
