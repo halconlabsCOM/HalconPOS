@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.26",
+    "latest_version":  "2.0.27",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-30",
     "release_notes":  {
-                          "es":  "• En el celular está todo lo de la PC, con el mismo menú: posibles ventas, alarmas, reporte, IA y ajustes\n• Usuarios con permisos: lector sólo mira, entrenador además atiende alarmas y le enseña a la IA, dueño hace todo\n• Preguntale lo que quieras a la IA en el chat: mira la cámara, examina la imagen y te contesta con lo que ve\n• Podés nombrar el local o la cámara, o preguntar por todas a la vez\n• Si le contás quién es alguien y no sabe de cuál hablás, te lo pregunta"
+                          "es":  "• El menú de la PC y el del celular tienen lo mismo: vincular, actualizaciones, modo claro u oscuro y cerrar sesión\n• En el celular, la primera pantalla sigue a mano para probar cámaras aunque ya esté vinculado\n• Al cerrar la sesión el equipo recuerda el local: para volver alcanza con tu clave"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.26/halcon-monitor-2.0.26.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.27/halcon-monitor-2.0.27.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "8fb65d1797e13c6e68db50b07646ab9b400ee82834ea586ac952e6a74e6dc537"
+                                      "sha256":  "0b6c375c1b6e7ed4fd9d9e6be996cdea641f30d7904ba8ed17426504db6d55be"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.26/HalconMonitor-Setup-2.0.26.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.27/HalconMonitor-Setup-2.0.27.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "60f542c9b6955d503ecc8e8636ef47634ca999b1e434590ac901dcdd86816707"
+                                      "sha256":  "a442c9734b482dc43e3a3168c0de2a900cfe66065289a92dbadbab9d132b15ef"
                                   }
                   }
 }
