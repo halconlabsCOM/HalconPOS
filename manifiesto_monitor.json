@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.22",
+    "latest_version":  "2.0.23",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-29",
     "release_notes":  {
-                          "es":  "• Pedile a la IA que mire una cámara: «revisá el local 37, ¿están vendiendo?»\n• Marca sola las posibles ventas, con su video, para que las confirmes en «Revisar»\n• Anota a quién atiende cada vendedor aunque no esté marcada la caja\n• Al actualizar en la PC, el vigía se detiene y vuelve solo"
+                          "es":  "• Decile a la IA «esto es una venta»: guarda el video y las capturas seguidas como ejemplo\n• Pedile que mire una cámara: «revisá el local 37, ¿están vendiendo?»\n• Marca sola las posibles ventas, con su video, para que las confirmes en «Revisar»"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.22/halcon-monitor-2.0.22.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.23/halcon-monitor-2.0.23.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "f8f97f02812e96a5dfd7de76094226b1729ef6d30e9120e37bbaf0594bddd1af"
+                                      "sha256":  "db80127b4e6a8a9d8e8cba756a1b602f5097fae90310ce72a33d1886444439ab"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.22/HalconMonitor-Setup-2.0.22.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.23/HalconMonitor-Setup-2.0.23.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "21c9ba02205727705b866dd80fa56aa62bec26e78d47d1f947021c5becfca096"
+                                      "sha256":  "79900a2345b29ebd9f4d4d67487f82658d93409d526fe61f3096595a5c505a4e"
                                   }
                   }
 }
