@@ -1,46 +1,46 @@
 {
     "_comentario": "COPIA DE CONSULTA. El que MANDA es el publicado en la raiz de https://github.com/halconlabsCOM/HalconPOS (rama main): ese es el que cada aplicacion instalada lee al arrancar. Esta copia no publica nada. Antes de publicar una version, parti del PUBLICADO (scripts/check_manifest.ps1 avisa si esta copia quedo vieja). Ver docs/despliegue/guia_de_despliegue.md, secciones 5 y 6.",
-    "latest_version": "1.0.79",
-    "min_version": "1.0.75",
+    "latest_version": "1.0.80",
+    "min_version": "1.0.80",
     "is_mandatory": true,
-    "release_date": "2026-12-28",
+    "release_date": "2026-12-31",
     "release_notes": {
-        "es": "Agregar y editar producto, más simple en la PC y en el celular: el costo se carga en pesos o en dólares y el otro se calcula con la cotización configurada. Al editar, cambiar el costo recalcula la ganancia y no toca el precio de venta. En la PC, la ventana se puede agrandar y las listas desplegables son nuevas. Además: en el Kardex ya no se pierde el Enter o el lector si se usa antes de que cargue el catálogo, y en el celular «Elegí la caja» entra en la pantalla con el teclado abierto.",
-        "en": "Add and edit product, simpler on PC and phone: enter the cost in local currency or in dollars and the other one is calculated with the configured exchange rate. When editing, changing the cost recalculates the markup and does not touch the sale price. On PC, the window can be resized and dropdown lists are new. Also: in the Kardex, Enter or the scanner is no longer lost if used before the catalog loads, and on phones \"Choose the register\" fits the screen with the keyboard open."
+        "es": "Actualización obligatoria. Corrige importes en ventas, caja, bancos, compras, stock, transferencias e informes (ganancia, impuestos y Libro IVA). Comandas: una mesa ya no se puede cobrar dos veces desde dos equipos. Si otra persona cambió el producto o la compra que estás editando, la aplicación avisa y te deja elegir. Al devolver, anular o recibir un producto eliminado, vuelve a estar disponible. Los cobros, pagos y gastos ya no aceptan una fecha futura.",
+        "en": "Mandatory update. Fixes amounts in sales, cash register, banks, purchases, stock, transfers and reports (profit, taxes and VAT book). Dining: a table can no longer be charged twice from two devices. If someone else changed the product or purchase you are editing, the app warns you and lets you choose. When a deleted product is returned, voided or received, it becomes available again. Collections, payments and expenses no longer accept a future date."
     },
     "platforms": {
         "android": {
             "_por_que_abis": "El APK universal pesa 203.6 MB y de esos ~112 MB son codigo que el telefono de quien lo baja NO puede ejecutar: lleva las tres arquitecturas y cada equipo usa una. Compilado por arquitectura pesa ~90 MB. La aplicacion elige sola cual bajar con Abi.current(); si no reconoce la suya, usa download_url.",
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-universal.apk",
-            "file_size_mb": 208.6,
-            "sha256": "de0a0c9aa7966b268e072985438d8e135a1e3f9b7014a7562aa30b2dbc9450a1",
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.80/HalconPOS-1.0.80-universal.apk",
+            "file_size_mb": 209.7,
+            "sha256": "1a9ffa6521ba6649b3c481bf4d1c6ace4419f2e518241b3bdd83ba8ffa10e222",
             "play_store_url": "https://play.google.com/store/apps/details?id=com.halconlabs.halconpos",
             "abis": {
                 "arm64-v8a": {
                     "_para": "Todos los telefonos Android de los ultimos ~8 anios.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-arm64-v8a.apk",
-                    "file_size_mb": 92.5,
-                    "sha256": "0265829d78897ed3492563fc097705bf4e8cc7839579f32c9f2d01c40f068a11"
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.80/HalconPOS-1.0.80-arm64-v8a.apk",
+                    "file_size_mb": 92.9,
+                    "sha256": "0533047cfa5a1183b3653cafdc83abc7035e73e7c347f2d96514844eda8a5a3b"
                 },
                 "armeabi-v7a": {
                     "_para": "Equipos de 32 bits, mas viejos.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-armeabi-v7a.apk",
-                    "file_size_mb": 92.8,
-                    "sha256": "334cd7561155e68bce8a1bb3416922cbd80ffc0399b3de606b07e592004f00ed"
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.80/HalconPOS-1.0.80-armeabi-v7a.apk",
+                    "file_size_mb": 93.2,
+                    "sha256": "c320c7d4d70e070148856308d7b76d3c73da4881833081cf3927a06e2d710590"
                 },
                 "x86_64": {
                     "_para": "Emuladores de Android en PC.",
-                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-1.0.79-x86_64.apk",
-                    "file_size_mb": 93.9,
-                    "sha256": "c79109950c1e1b78d974856a64787d1000667974b4de6278d5ed8e683faa0f22"
+                    "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.80/HalconPOS-1.0.80-x86_64.apk",
+                    "file_size_mb": 94.3,
+                    "sha256": "8e1f800576dd3e8d4110adedf06cb9d4c55f4106a69855abfd9220089904d0f8"
                 }
             }
         },
         "windows": {
-            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.79/HalconPOS-Setup-1.0.79.exe",
-            "file_size_mb": 40.9,
-            "sha256": "28bde855a3d0658fc3cc169132b4beea79919b82533a05e34bd00e3ace68b642"
+            "download_url": "https://github.com/halconlabsCOM/HalconPOS/releases/download/v1.0.80/HalconPOS-Setup-1.0.80.exe",
+            "file_size_mb": 41.1,
+            "sha256": "d474801a9af9f37f58a3ed7e65619bded8f68d3aa64d430fdc5a90797066b3f0"
         }
     },
-    "_por_que_min_version_sube_ahora": "23/12/2026: decisión del dueño. La 1.0.75 es obligatoria porque la corrección de inventario cambia también la vía por SQL directo: una PC sin actualizar seguiría borrando lo vendido entre el conteo y el cierre de la auditoría."
+    "_por_que_min_version_sube_ahora": "31/12/2026: decisión del dueño. La 1.0.80 es obligatoria porque corrige cálculos de dinero y de stock que también viven en la aplicación (vía por SQL directo) y el cobro de mesas desde dos equipos: una PC o un teléfono sin actualizar seguirían con las reglas viejas."
 }
