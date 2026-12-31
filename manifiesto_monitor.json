@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.29",
+    "latest_version":  "2.0.30",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-31",
     "release_notes":  {
-                          "es":  "• Las flechas de la cámara obedecen al toque, y la cámara queda donde la dejás\n• Las ventas se siguen hasta que el cliente se va, con el video entero\n• Al chat se le puede pedir que revise lo grabado a una hora: cuenta qué pasó y muestra el video\n• El aviso de actualización queda siempre por encima de todo, también de la clave\n• Teléfono del local: se puede bloquear el Wi-Fi para que nadie lo cambie (hay que prepararlo una vez, por cable)\n• PC: «Apagar la vigilancia» en el menú libera la memoria, y se vuelve a encender desde la app\n• Los videos copiados de la memoria de la cámara duran lo que duraron de verdad"
+                          "es":  "• El celular entra a la PC desde cualquier red: otro Wi-Fi o datos móviles. Antes hay que abrir la app una vez en el mismo Wi-Fi que la PC\n• Sin conexión con la PC también se puede buscar actualizaciones\n• El video de una posible venta queda entero aunque la cámara reconozca a esa persona como del personal\n• En el chat, al marcar algo y escribir «eso es un…», la IA aprende el nombre"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.29/halcon-monitor-2.0.29.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.30/halcon-monitor-2.0.30.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "dea66542d5eba59289bd79d57daf4932b8a34754169ca65582a532c5cef7ae74"
+                                      "sha256":  "25bc2d6fb34df122e98de9e3f29e8e2d392c9d6759408430034de6aa7f3d6329"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.29/HalconMonitor-Setup-2.0.29.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.30/HalconMonitor-Setup-2.0.30.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "05796244071adacf9b311e8de92eae34131dff75393e081a41e8861049ae4e3c"
+                                      "sha256":  "caa81441ff0940e74eb45dfd72fe4f619fde6b4835b644b449f7e1158b7945bc"
                                   }
                   }
 }
