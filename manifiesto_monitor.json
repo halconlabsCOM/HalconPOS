@@ -1,21 +1,21 @@
 {
-    "latest_version":  "2.0.30",
+    "latest_version":  "2.0.31",
     "min_version":  "2.0.0",
     "is_mandatory":  false,
     "release_date":  "2026-12-31",
     "release_notes":  {
-                          "es":  "• El celular entra a la PC desde cualquier red: otro Wi-Fi o datos móviles. Antes hay que abrir la app una vez en el mismo Wi-Fi que la PC\n• Sin conexión con la PC también se puede buscar actualizaciones\n• El video de una posible venta queda entero aunque la cámara reconozca a esa persona como del personal\n• En el chat, al marcar algo y escribir «eso es un…», la IA aprende el nombre"
+                          "es":  "• Nuevo en el menú: «Agregar teléfono de un local» muestra el QR para vincularlo, en la PC y en el celular del dueño, desde cualquier red\n• «Agregar local», el que servía para conectarse con otra PC, ahora se llama «Conectar con otra PC»\n• Si el QR vence, la app lo dice y deja pedir otro"
                       },
     "platforms":  {
                       "android":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.30/halcon-monitor-2.0.30.apk",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.31/halcon-monitor-2.0.31.apk",
                                       "file_size_mb":  35,
-                                      "sha256":  "25bc2d6fb34df122e98de9e3f29e8e2d392c9d6759408430034de6aa7f3d6329"
+                                      "sha256":  "912b1ed8faa2f7302ff9cdca99c31de06c186ac246497b94c302af312c856085"
                                   },
                       "windows":  {
-                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.30/HalconMonitor-Setup-2.0.30.exe",
+                                      "download_url":  "https://github.com/halconlabsCOM/HalconPOS/releases/download/halcon-monitor-2.0.31/HalconMonitor-Setup-2.0.31.exe",
                                       "file_size_mb":  130,
-                                      "sha256":  "caa81441ff0940e74eb45dfd72fe4f619fde6b4835b644b449f7e1158b7945bc"
+                                      "sha256":  "f32d3ea36d8d74272cd7f1e6f5f11e54440d3fb6c15654104fe24c58efcfb6cb"
                                   }
                   }
 }
